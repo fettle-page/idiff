@@ -1,27 +1,37 @@
-# KeePass 2.61.1
+# KeePass 2.62
 
-## KeePass 2.61.1: installed
+## KeePass 2.62: installed
 
 - ⚠ Starts with Windows
 - ✓ No services, drivers or firewall rules
 - · Files in Program Files \(9 MB\)
 - · Adds a Start menu entry
-- · 3 Windows background changes hidden \(listed below\)
+- · 5 Windows background changes hidden \(listed below\)
+
+### Also changed while installing \(couldn't tell if it was this app\)
+
+- · Added store app "Microsoft Visual C++ 2015 UWP Runtime Package"
 
 ### Hidden: Windows background changes
 
 - · Changed service "BITS"
 - · Changed service "PcaSvc"
+- · Changed store app "Windows Security"
 - · Added store app "Windows Package Manager Source \(winget\) V2"
+- · Added link handler "windowsdefender"
 
 ## After uninstall
 
-### KeePass 2.61.1: after uninstall, no leftovers
+### KeePass 2.62: after uninstall, no leftovers
 
 - ✓ Nothing left behind
 
 ## How this was made
 
-Installed silently with winget on a fresh GitHub Actions runner (win25-vs2026 20261030.294.1) by idiff 1.1.0 on 2026-11-04, then uninstalled silently. The app itself was never started. [Workflow run](https://github.com/fettle-page/idiff/actions/runs/41841853441). idiff only reads; see the README for how it decides what belongs to the app.
+Installed silently with winget on a fresh GitHub Actions runner (win25-vs2026 20261129.326.1) by idiff 1.1.0 on 2026-12-07, then uninstalled silently. The app itself was never started. [Workflow run](https://github.com/fettle-page/idiff/actions/runs/47825829550). idiff only reads; see the README for how it decides what belongs to the app.
 
 [How idiff decides what's the app's](../../README.md#how-it-decides-whats-the-apps)
+
+## Older versions
+
+- [2.61.1](2.61.1.md) (2026-11-04)

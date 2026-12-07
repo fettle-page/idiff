@@ -1,6 +1,6 @@
-# Mullvad VPN 2026.5
+# Mullvad VPN 2026.6
 
-## Mullvad VPN 2026.5: installed
+## Mullvad VPN 2026.6: installed
 
 - ⚠ Installs 1 driver: Mullvad Split Tunnel Service
 - ⚠ Adds 1 background service: Mullvad VPN Service \(starts with Windows\) \(full system rights\)
@@ -19,12 +19,16 @@
 
 ## After uninstall
 
-### Mullvad VPN 2026.5: after uninstall, no leftovers
+### Mullvad VPN 2026.6: after uninstall, no leftovers
 
 - ✓ Nothing left behind
 
 ## How this was made
 
-Installed silently with winget on a fresh GitHub Actions runner (win25-vs2026 20261103.298.1) by idiff 1.1.0 on 2026-11-04, then uninstalled silently. The app itself was never started. [Workflow run](https://github.com/fettle-page/idiff/actions/runs/41841853441). idiff only reads; see the README for how it decides what belongs to the app.
+Installed silently with winget on a fresh GitHub Actions runner (win25-vs2026 20261129.326.1) by idiff 1.1.0 on 2026-12-07, then uninstalled silently. The app itself was never started. [Workflow run](https://github.com/fettle-page/idiff/actions/runs/47825829550). idiff only reads; see the README for how it decides what belongs to the app.
 
 [How idiff decides what's the app's](../../README.md#how-it-decides-whats-the-apps)
+
+## Older versions
+
+- [2026.5](2026.5.md) (2026-11-04)

@@ -1,0 +1,194 @@
+{
+  "meta": {
+    "id": "Brave.Brave",
+    "name": "Brave",
+    "version": "158.1.100.62",
+    "date": "2026-12-07",
+    "idiff_version": "1.1.0",
+    "runner_image": "win25-vs2026 20261129.326.1",
+    "run_url": "https://github.com/fettle-page/idiff/actions/runs/47825829550",
+    "failed": null
+  },
+  "receipt": {
+    "mode": "Install",
+    "title": "Brave 158.1.100.62: installed",
+    "lines": [
+      {
+        "level": "Warn",
+        "text": "2 scheduled tasks: runs an updater every day",
+        "items": [
+          "\\bravesoftwareupdatetaskusers-1-5-21-3844424287-2097225502-1594716964-500core{35527162-3026-4712-bd1b-0dd976109a29}",
+          "\\bravesoftwareupdatetaskusers-1-5-21-3844424287-2097225502-1594716964-500ua{2af09fb1-2789-4296-9f0e-636028d095eb}"
+        ],
+        "why": [
+          "runs from the app's folder",
+          "runs from the app's folder"
+        ]
+      },
+      {
+        "level": "Warn",
+        "text": "Starts with Windows",
+        "items": [
+          "run|hkcu|software\\microsoft\\windows\\currentversion\\run|bravesoftware update"
+        ],
+        "why": [
+          "runs from the app's folder"
+        ]
+      },
+      {
+        "level": "Warn",
+        "text": "Allows incoming connections for brave.exe",
+        "items": [
+          "{d52fa29c-891b-417a-a822-3ca9cb90e150}"
+        ],
+        "why": [
+          "runs from the app's folder"
+        ]
+      },
+      {
+        "level": "Good",
+        "text": "No services or drivers",
+        "items": [],
+        "why": []
+      },
+      {
+        "level": "Note",
+        "text": "Opens brave-browser:// links",
+        "items": [
+          "protocol|hkcu|brave-browser"
+        ],
+        "why": [
+          "runs from the app's folder"
+        ]
+      },
+      {
+        "level": "Good",
+        "text": "Files only in your user folder (1.4 GB)",
+        "items": [
+          "c:\\users\\runneradmin\\appdata\\local\\bravesoftware"
+        ],
+        "why": [
+          "inside the app's folder"
+        ]
+      },
+      {
+        "level": "Note",
+        "text": "Adds a desktop shortcut",
+        "items": [
+          "c:\\users\\runneradmin\\desktop\\brave.lnk"
+        ],
+        "why": [
+          "runs from the app's folder"
+        ]
+      },
+      {
+        "level": "Note",
+        "text": "Adds a Start menu entry",
+        "items": [
+          "c:\\users\\runneradmin\\appdata\\roaming\\microsoft\\windows\\start menu\\programs\\brave.lnk"
+        ],
+        "why": [
+          "runs from the app's folder"
+        ]
+      },
+      {
+        "level": "Note",
+        "text": "3 Windows background changes hidden (idiff show --all)",
+        "items": [],
+        "why": []
+      }
+    ],
+    "unknown": [
+      {
+        "level": "Note",
+        "text": "Added store app \"WindowsAppRuntime.2\"",
+        "items": [
+          "microsoft.windowsappruntime.2_8wekyb3d8bbwe"
+        ],
+        "why": [
+          "no rule matched"
+        ]
+      }
+    ],
+    "hidden": [
+      {
+        "level": "Note",
+        "text": "Changed service \"BITS\"",
+        "items": [
+          "bits"
+        ],
+        "why": [
+          "part of Windows"
+        ]
+      },
+      {
+        "level": "Note",
+        "text": "Changed service \"PcaSvc\"",
+        "items": [
+          "pcasvc"
+        ],
+        "why": [
+          "part of Windows"
+        ]
+      },
+      {
+        "level": "Note",
+        "text": "Added store app \"Windows Package Manager Source (winget) V2\"",
+        "items": [
+          "microsoft.winget.source_8wekyb3d8bbwe"
+        ],
+        "why": [
+          "Windows background change: winget refreshing its package list"
+        ]
+      }
+    ]
+  },
+  "leftovers": {
+    "mode": "Leftovers",
+    "title": "Brave 158.1.100.62: after uninstall, 4 leftovers",
+    "lines": [
+      {
+        "level": "Bad",
+        "text": "Scheduled task \"BraveSoftwareUpdateTaskUserS-1-5-21-3844424287-2097225502-1594716964-500Core{35527162-3026-4712-BD1B-0DD976109A29}\" is still there",
+        "items": [
+          "\\bravesoftwareupdatetaskusers-1-5-21-3844424287-2097225502-1594716964-500core{35527162-3026-4712-bd1b-0dd976109a29}"
+        ],
+        "why": [
+          "runs from the app's folder"
+        ]
+      },
+      {
+        "level": "Bad",
+        "text": "Scheduled task \"BraveSoftwareUpdateTaskUserS-1-5-21-3844424287-2097225502-1594716964-500UA{2AF09FB1-2789-4296-9F0E-636028D095EB}\" is still there",
+        "items": [
+          "\\bravesoftwareupdatetaskusers-1-5-21-3844424287-2097225502-1594716964-500ua{2af09fb1-2789-4296-9f0e-636028d095eb}"
+        ],
+        "why": [
+          "runs from the app's folder"
+        ]
+      },
+      {
+        "level": "Bad",
+        "text": "Startup entry \"BraveSoftware Update\" is still there",
+        "items": [
+          "run|hkcu|software\\microsoft\\windows\\currentversion\\run|bravesoftware update"
+        ],
+        "why": [
+          "runs from the app's folder"
+        ]
+      },
+      {
+        "level": "Bad",
+        "text": "331 MB in AppData\\Local\\BraveSoftware",
+        "items": [
+          "c:\\users\\runneradmin\\appdata\\local\\bravesoftware"
+        ],
+        "why": [
+          "inside the app's folder"
+        ]
+      }
+    ],
+    "unknown": [],
+    "hidden": []
+  }
+}

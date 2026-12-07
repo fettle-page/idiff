@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "id": "NordSecurity.NordVPN",
+    "name": "NordVPN",
+    "version": "8.17.2.0",
+    "date": "2026-12-07",
+    "idiff_version": "1.1.0",
+    "runner_image": "win25-vs2026 20261129.326.1",
+    "run_url": "https://github.com/fettle-page/idiff/actions/runs/47825829550",
+    "failed": null
+  },
+  "receipt": {
+    "mode": "Install",
+    "title": "NordVPN 8.17.2.0: installed",
+    "lines": [
+      {
+        "level": "Warn",
+        "text": "Installs 1 driver: NordVPN Divert Driver",
+        "items": [
+          "ndivert"
+        ],
+        "why": [
+          "runs from the app's folder"
+        ]
+      },
+      {
+        "level": "Warn",
+        "text": "Adds 4 background services: norddns, nordsec-threatprotection-service, NordSec Update Service, nordvpn-service (starts with Windows) (full system rights)",
+        "items": [
+          "norddns",
+          "nordsec-threatprotection-service",
+          "nordupdaterservice",
+          "nordvpn-service"
+        ],
+        "why": [
+          "runs from the app's folder",
+          "runs from the app's folder",
+          "runs from the app's folder",
+          "runs from the app's folder"
+        ]
+      },
+      {
+        "level": "Warn",
+        "text": "Allows incoming connections for NordVPN NordDNS",
+        "items": [
+          "{40e781d1-f52e-472c-a26e-5f3f985650ec}"
+        ],
+        "why": [
+          "name matches the app (a weak sign)"
+        ]
+      },
+      {
+        "level": "Note",
+        "text": "Opens nordvpn://, nordvpn.notification:// links",
+        "items": [
+          "protocol|hklm|nordvpn",
+          "protocol|hklm|nordvpn.notification"
+        ],
+        "why": [
+          "runs from the app's folder",
+          "runs from the app's folder"
+        ]
+      },
+      {
+        "level": "Note",
+        "text": "Files in Program Files (441 MB)",
+        "items": [
+          "c:\\program files\\nordupdater",
+          "c:\\program files\\nordvpn"
+        ],
+        "why": [
+          "inside the app's folder",
+          "inside the app's folder"
+        ]
+      },
+      {
+        "level": "Note",
+        "text": "Files in ProgramData (643 KB)",
+        "items": [
+          "c:\\programdata\\nordupdater",
+          "c:\\programdata\\nordvpn"
+        ],
+        "why": [
+          "inside the app's folder",
+          "inside the app's folder"
+        ]
+      },
+      {
+        "level": "Note",
+        "text": "Adds a desktop shortcut",
+        "items": [
+          "c:\\users\\public\\desktop\\nordvpn.lnk"
+        ],
+        "why": [
+          "runs from the app's folder"
+        ]
+      },
+      {
+        "level": "Note",
+        "text": "Adds a Start menu entry",
+        "items": [
+          "c:\\programdata\\microsoft\\windows\\start menu\\programs\\nordsec\\nordvpn diagnostics.lnk",
+          "c:\\programdata\\microsoft\\windows\\start menu\\programs\\nordsec\\nordvpn.lnk"
+        ],
+        "why": [
+          "runs from the app's folder",
+          "runs from the app's folder"
+        ]
+      },
+      {
+        "level": "Note",
+        "text": "Also installed: Microsoft Windows Desktop Runtime - 8.0.34 (x64), NordUpdater",
+        "items": [],
+        "why": []
+      },
+      {
+        "level": "Note",
+        "text": "3 Windows background changes hidden (idiff show --all)",
+        "items": [],
+        "why": []
+      }
+    ],
+    "unknown": [
+      {
+        "level": "Note",
+        "text": "Added driver \"ovpn-dco\"",
+        "items": [
+          "ovpn-dco"
+        ],
+        "why": [
+          "no rule matched"
+        ]
+      },
+      {
+        "level": "Note",
+        "text": "Added driver \"WireGuard\"",
+        "items": [
+          "wireguard"
+        ],
+        "why": [
+          "no rule matched"
+        ]
+      }
+    ],
+    "hidden": [
+      {
+        "level": "Note",
+        "text": "Changed service \"PcaSvc\"",
+        "items": [
+          "pcasvc"
+        ],
+        "why": [
+          "part of Windows"
+        ]
+      },
+      {
+        "level": "Note",
+        "text": "Added folder \"AppData\\Local\\PeerDistRepub\"",
+        "items": [
+          "c:\\users\\runneradmin\\appdata\\local\\peerdistrepub"
+        ],
+        "why": [
+          "Windows background change: BranchCache, Windows' download cache"
+        ]
+      },
+      {
+        "level": "Note",
+        "text": "Added store app \"Windows Package Manager Source (winget) V2\"",
+        "items": [
+          "microsoft.winget.source_8wekyb3d8bbwe"
+        ],
+        "why": [
+          "Windows background change: winget refreshing its package list"
+        ]
+      }
+    ]
+  },
+  "leftovers": {
+    "mode": "Leftovers",
+    "title": "NordVPN 8.17.2.0: after uninstall, no leftovers",
+    "lines": [
+      {
+        "level": "Good",
+        "text": "Nothing left behind",
+        "items": [],
+        "why": []
+      },
+      {
+        "level": "Note",
+        "text": "Left installed: Microsoft .NET Host - 8.0.34 (x64), Microsoft .NET Host FX Resolver - 8.0.34 (x64), Microsoft Windows Desktop Runtime - 8.0.34 (x64). They came with the app, and other apps may use them.",
+        "items": [
+          "hklm\\native\\{68c3b885-1746-4eb8-b41e-01d2e6831c0e}",
+          "hklm\\native\\{d2f6c079-094e-458d-b1d0-0e2732220026}",
+          "hklm\\wow6432node\\{de6ce2b1-81f5-406c-a0ca-534ccdf2ad7e}"
+        ],
+        "why": [
+          "added by this install",
+          "added by this install",
+          "the installed program's own entry"
+        ]
+      }
+    ],
+    "unknown": [],
+    "hidden": []
+  }
+}
